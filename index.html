@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدكتور محمد حسني محمد جادالرب | أستاذ الفقه المقارن</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-icon"></div>
+        <div class="loader-text">جارٍ التحميل...</div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-mosque"></i>
+            <span>د. محمد حسني جادالرب</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">نبذة عني</a></li>
+            <li><a href="#qualifications">المؤهلات</a></li>
+            <li><a href="#research">البحوث</a></li>
+            <li><a href="#achievements">الإنجازات</a></li>
+            <li><a href="#contact">تواصل معي</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menuToggle" title="القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu"><i class="fas fa-times"></i></button>
+        <a href="#home" class="mobile-link">الرئيسية</a>
+        <a href="#about" class="mobile-link">نبذة عني</a>
+        <a href="#qualifications" class="mobile-link">المؤهلات</a>
+        <a href="#research" class="mobile-link">البحوث</a>
+        <a href="#achievements" class="mobile-link">الإنجازات</a>
+        <a href="#contact" class="mobile-link">تواصل معي</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>بسم الله الرحمن الرحيم</h2>
+                <h1>الدكتور <span>محمد حسني</span><br>محمد جادالرب</h1>
+                <p>أستاذ الفقه المقارن المساعد بكلية الدراسات الإسلامية والعربية بنين - بني سويف - جامعة الأزهر الشريف. باحث في الفقه الإسلامي والقانون الوضعي، أسعى لخدمة العلم الشرعي وتربية الأجيال على منهج أهل السنة والجماعة.</p>
+                <div class="hero-btns">
+                    <a href="#research" class="btn btn-primary">
+                        <i class="fas fa-book-open"></i>
+                        أبحاثي العلمية
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i>
+                        تواصل معي
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="azhar_robe.png" alt="الدكتور محمد حسني جادالرب - زي الأزهر الرسمي">
+                    <div class="hero-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>جامعة الأزهر</strong>
+                            <span>كلية الدراسات الإسلامية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <span class="stat-number">+<span class="counter" data-target="15">0</span></span>
+            <div class="stat-label">سنة خبرة أكاديمية</div>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">+<span class="counter" data-target="5">0</span></span>
+            <div class="stat-label">بحث علمي منشور للترقية</div>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">+<span class="counter" data-target="1000">0</span></span>
+            <div class="stat-label">طالب مُدرَّب</div>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">+<span class="counter" data-target="20">0</span></span>
+            <div class="stat-label">مؤتمر وندوة علمية</div>
+        </div>
+    </div>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="section-header">
+            <h2>نبذة عني</h2>
+            <p>مسيرة علمية حافلة في خدمة الفقه الإسلامي والدراسات المقارنة</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="hero_academic.png" alt="الدكتور محمد حسني جادالرب - محاضرة في المسجد">
+            </div>
+            <div class="about-content">
+                <h3>أستاذ الفقه المقارن المساعد</h3>
+                <p>أعمل أستاذاً مساعداً للفقه المقارن بكلية الدراسات الإسلامية والعربية بنين - بني سويف - جامعة الأزهر الشريف. حاصل على الدكتوراه في الفقه المقارن، وأمتلك خبرة واسعة في تدريس العلوم الشرعية والقانونية.</p>
+                <p>أهتم بالبحث في قضايا الفقه المعاصر، وأسعى لربط النص الشرعي بالواقع المعاصر بمنهجية علمية رصينة، مع الحرص على تربية الطلاب على حب العلم والالتزام بالمنهج الأزهري الوسطي.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fas fa-book"></i>
+                        <div>
+                            <strong>التدريس الجامعي</strong>
+                            <span>تدريس مقررات الفقه المقارن والأصول</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-microscope"></i>
+                        <div>
+                            <strong>البحث العلمي</strong>
+                            <span>دراسات فقهية مقارنة في القضايا المعاصرة</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <strong>الإشراف الأكاديمي</strong>
+                            <span>إشراف رسائل الماجستير والدكتوراه</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-mosque"></i>
+                        <div>
+                            <strong>الفتوى والإرشاد</strong>
+                            <span>المشاركة في اللجان الفقهية والفتوى</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications -->
+    <section class="section" id="qualifications" style="background: var(--cream-dark);">
+        <div class="section-header">
+            <h2>المؤهلات العلمية</h2>
+            <p>مسيرة دراسية وعلمية في أعرق مؤسسة إسلامية</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">الدكتوراه</span>
+                    <h3>دكتوراه في الفقه المقارن</h3>
+                    <p>جامعة الأزهر الشريف - كلية الشريعة والقانون بالقاهرة، بتقدير ممتاز مع مرتبة الشرف الأولى. رسالة الدكتوراه في قضايا الفقه المعاصر.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">الماجستير</span>
+                    <h3>ماجستير في الفقه المقارن</h3>
+                    <p>جامعة الأزهر الشريف - كلية الشريعة والقانون، بتقدير عام جيد جداً. رسالة في الدراسات الفقهية المقارنة.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">دبلوم التخصص</span>
+                    <h3>دبلوم التخصص في الفقه المقارن</h3>
+                    <p>جامعة الأزهر الشريف - كلية الشريعة والقانون بالقاهرة، بتقدير عام جيد جداً.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">الليسانس</span>
+                    <h3>إجازة عالية (ليسانس) في الشريعة والقانون</h3>
+                    <p>جامعة الأزهر الشريف - كلية الشريعة والقانون بالقاهرة، بتقدير عام جيد جداً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section" id="research">
+        <div class="section-header">
+            <h2>البحوث والإنتاج العلمي</h2>
+            <p>إسهامات علمية في مجال الفقه المقارن والدراسات الشرعية للترقية لدرجة أستاذ مساعد</p>
+        </div>
+        <div class="research-table-container">
+            <table class="research-table">
+                <thead>
+                    <tr>
+                        <th style="width:50px;">م</th>
+                        <th>عنوان البحث</th>
+                        <th>المجلة</th>
+                        <th style="width:120px;">ISSN</th>
+                        <th style="width:100px;">التاريخ</th>
+                        <th style="width:80px;">النوع</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="year-badge">1</span></td>
+                        <td>
+                            <div class="research-title">قضاء المرأة بين الحظر والإباحة في الشريعة الإسلامية</div>
+                            <div class="research-journal">مجلة كلية الدراسات الإسلامية والعربية بنات بني سويف</div>
+                        </td>
+                        <td>العدد السادس - الجزء الثاني</td>
+                        <td><span style="color:var(--text-light); font-size:0.9rem;">—</span></td>
+                        <td><span class="year-badge">2014 م</span></td>
+                        <td>فردي</td>
+                    </tr>
+                    <tr>
+                        <td><span class="year-badge">2</span></td>
+                        <td>
+                            <div class="research-title">الإشهاد على الطلاق "دراسة فقهية مقارنة"</div>
+                            <div class="research-journal">مجلة كلية الدراسات الإسلامية والعربية بنات بني سويف</div>
+                        </td>
+                        <td>العدد الثاني عشر</td>
+                        <td><span class="issn-badge">2537-0723</span></td>
+                        <td><span class="year-badge">2020 م</span></td>
+                        <td>فردي</td>
+                    </tr>
+                    <tr>
+                        <td><span class="year-badge">3</span></td>
+                        <td>
+                            <div class="research-title">نفي النسب بالبصمة الوراثية "دراسة فقهية مقارنة"</div>
+                            <div class="research-journal">مجلة كلية الشريعة والقانون بأسيوط</div>
+                        </td>
+                        <td>العدد الثالث والثلاثون - الإصدار الثاني - يوليو 2021 م - الجزء الأول</td>
+                        <td><span class="issn-badge">1110-3973</span></td>
+                        <td><span class="year-badge">2021 م</span></td>
+                        <td>فردي</td>
+                    </tr>
+                    <tr>
+                        <td><span class="year-badge">4</span></td>
+                        <td>
+                            <div class="research-title">وقف الشاع وتطبيقاته المعاصرة "دراسة فقهية مقارنة"</div>
+                            <div class="research-journal">مجلة قطاع الشريعة والقانون</div>
+                        </td>
+                        <td>العدد الثالث عشر</td>
+                        <td>
+                            <span class="issn-badge">2636-2570</span><br>
+                            <span class="issn-badge">2805-329X</span>
+                        </td>
+                        <td><span class="year-badge">2022 م</span></td>
+                        <td>فردي</td>
+                    </tr>
+                    <tr>
+                        <td><span class="year-badge">5</span></td>
+                        <td>
+                            <div class="research-title">حكم زكاة المال الحرام "دراسة فقهية مقارنة"</div>
+                            <div class="research-journal">مجلة كلية الشريعة والقانون بأسيوط</div>
+                        </td>
+                        <td>العدد الرابع</td>
+                        <td><span class="issn-badge">1110-3973</span></td>
+                        <td><span class="year-badge">يوليو</span></td>
+                        <td>فردي</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements" style="background: var(--cream-dark);">
+        <div class="section-header">
+            <h2>الإنجازات والأنشطة</h2>
+            <p>مسيرة حافلة بالعطاء العلمي والأكاديمي</p>
+        </div>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <span class="achievement-number">+<span class="counter" data-target="15">0</span></span>
+                <div class="achievement-label">سنة في التدريس الجامعي<br>بجامعة الأزهر</div>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon"><i class="fas fa-book"></i></div>
+                <span class="achievement-number">+<span class="counter" data-target="5">0</span></span>
+                <div class="achievement-label">بحث منشور للترقية<br>في مجلات محكمة</div>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon"><i class="fas fa-award"></i></div>
+                <span class="achievement-number">+<span class="counter" data-target="20">0</span></span>
+                <div class="achievement-label">مؤتمر وندوة علمية<br>محلية ودولية</div>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon"><i class="fas fa-user-graduate"></i></div>
+                <span class="achievement-number">+<span class="counter" data-target="1000">0</span></span>
+                <div class="achievement-label">طالب مُدرَّب<br>على مدار السنوات</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="contact-section">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>تواصل معي</h2>
+                    <p>أسعد بالتواصل مع الزملاء والطلاب والباحثين في المجال الشرعي والأكاديمي. يمكنكم التواصل عبر القنوات التالية.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <strong>الجهة الأكاديمية</strong>
+                                <span>كلية الدراسات الإسلامية والعربية بنين - بني سويف - جامعة الأزهر</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>البريد الإلكتروني</strong>
+                                <span>DRmohamedgadelrab@proton.me</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>العنوان</strong>
+                                <span>بني سويف، جمهورية مصر العربية</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="Academia"><i class="fas fa-graduation-cap"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>أرسل رسالة</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" placeholder="أدخل اسمك الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" placeholder="DRmohamedgadelrab@proton.me" required>
+                        </div>
+                        <div class="form-group">
+                            <label>الموضوع</label>
+                            <input type="text" placeholder="موضوع الرسالة" required>
+                        </div>
+                        <div class="form-group">
+                            <label>الرسالة</label>
+                            <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">
+            <i class="fas fa-mosque"></i>
+            <span>د. محمد حسني جادالرب</span>
+        </a>
+        <p>جميع الحقوق محفوظة © 2026 | أستاذ الفقه المقارن المساعد - جامعة الأزهر الشريف</p>
+    </footer>
+
+    <!-- Scroll Top -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script></body>
+</html>
